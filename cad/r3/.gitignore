@@ -1,0 +1,11 @@
+/components/
+/assemblies/
+/orbital_R2/components/
+/orbital_R2/assemblies/
+/orbital_R2/previews/
+/documentation/scene.json
+/orbital_R2/documentation/scene.json
+/previews/*.png
+/previews/*.glb
+/.venv/
+__pycache__/
