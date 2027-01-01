@@ -38,3 +38,4 @@ These figures are calculated estimates, not tested values. Proposed values are k
 
 - [Rev 2.23 technical plan](Photonic_Railway_Technical_Plan_Rev2.23_share.pdf) and [Rev 2.23 appendices](Photonic_Railway_Rev2.23_Appendices.pdf): governing paper-study baseline.
 - [R3 reference CAD and teardown](cad/r3/README.md): full source, visual assembly and teardown previews, component register, example native STEP, validation records and regeneration instructions. R3 is not a fabrication-ready or flight-qualified design and does not revise Rev 2.23.
+- [PR-POWER-002 Rev J0 candidate power architecture](engineering/power/rev_j0/README.md): direct-daylight and hybrid storage design change, tested energy screening, reserve/recharge sensitivities and standalone functional CAD zoning. This is a proposal; Rev 2.23 remains governing, the 40% RTE target is unverified, and O-147 remains HOLD.

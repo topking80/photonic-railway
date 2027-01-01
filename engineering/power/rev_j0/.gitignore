@@ -1,0 +1,6 @@
+__pycache__/
+cad/components/
+cad/assemblies/
+cad/documentation/scene.json
+cad/previews/*.glb
+cad/previews/*.png

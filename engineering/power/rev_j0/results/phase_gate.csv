@@ -1,0 +1,4 @@
+case,current_published_margin_pct,result,reason
+O-147 early survival,-31.65,HOLD: missing verified phase inputs,reported early deficit; phase-specific denominator and verified available energy unavailable
+SURVIVAL 40 kWh,6.772015,HOLD: reserve deficit,conditional 40 kWh usable; does not meet proposed reserve; not same scope as O-147
+Emergency Rev I,,HOLD: unverified capacity and peak recurrence,"installed mass, EOL usable capacity, charge window, peak profile and interfaces unknown"

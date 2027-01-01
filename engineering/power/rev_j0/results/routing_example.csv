@@ -1,0 +1,5 @@
+route,delivered_kwh,illustrative_net_efficiency,input_kwh
+direct_daylight,10.0,0.96,10.416667
+buffer_battery,10.0,0.9,11.111111
+rfc_baseline,10.0,0.313,31.948882
+rfc_candidate,10.0,0.4,25.000000

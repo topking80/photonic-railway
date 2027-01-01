@@ -1,0 +1,13 @@
+{
+  "revision": "PR-POWER-002 Rev J0 candidate",
+  "baseline_round_trip_efficiency": 0.313,
+  "screened_round_trip_efficiencies": [0.313, 0.35, 0.40, 0.45],
+  "proposed_reserve_fraction": 0.20,
+  "illustrative_nominal_to_usable_fraction": 0.80,
+  "illustrative_direct_path_efficiency": 0.96,
+  "illustrative_battery_round_trip_efficiency": 0.90,
+  "recharge_window_hours": [168, 240, 336],
+  "survival": {"required_load_energy_kwh": 37.463, "published_capacity_kwh": 40.0, "early_phase_margin_fraction": -0.3165},
+  "emergency": {"continuous_kw": 1.4, "dark_hours": 336, "peak_kw": 10.0, "assumed_peak_minutes": 5.0, "illustrative_peak_events": 1},
+  "illustrative_shifted_noncritical_energy_kwh": 10.0
+}

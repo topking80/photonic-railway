@@ -1,0 +1,13 @@
+case,load_energy_kwh,rte,recharge_for_consumed_energy_kwh,recharge_saving_vs_313_pct,proposed_reserve_usable_kwh,nominal_if_80pct_usable_kwh,recharge_if_full_reserve_used_kwh,scope
+SURVIVAL_TIER,37.463000,0.313,119.690096,0.000000,44.955600,56.194500,143.628115,"Rev 2.23 repository README, published load energy"
+SURVIVAL_TIER,37.463000,0.35,107.037143,10.571429,44.955600,56.194500,128.444571,"Rev 2.23 repository README, published load energy"
+SURVIVAL_TIER,37.463000,0.4,93.657500,21.750000,44.955600,56.194500,112.389000,"Rev 2.23 repository README, published load energy"
+SURVIVAL_TIER,37.463000,0.45,83.251111,30.444444,44.955600,56.194500,99.901333,"Rev 2.23 repository README, published load energy"
+EMERGENCY_14D_NO_PEAK,470.400000,0.313,1502.875399,0.000000,564.480000,705.600000,1803.450479,Rev I continuous net output; separate scope
+EMERGENCY_14D_NO_PEAK,470.400000,0.35,1344.000000,10.571429,564.480000,705.600000,1612.800000,Rev I continuous net output; separate scope
+EMERGENCY_14D_NO_PEAK,470.400000,0.4,1176.000000,21.750000,564.480000,705.600000,1411.200000,Rev I continuous net output; separate scope
+EMERGENCY_14D_NO_PEAK,470.400000,0.45,1045.333333,30.444444,564.480000,705.600000,1254.400000,Rev I continuous net output; separate scope
+EMERGENCY_14D_ONE_PEAK,471.116667,0.313,1505.165069,0.000000,565.340000,706.675000,1806.198083,Rev I continuous + one assumed incremental peak; recurrence unknown
+EMERGENCY_14D_ONE_PEAK,471.116667,0.35,1346.047619,10.571429,565.340000,706.675000,1615.257143,Rev I continuous + one assumed incremental peak; recurrence unknown
+EMERGENCY_14D_ONE_PEAK,471.116667,0.4,1177.791667,21.750000,565.340000,706.675000,1413.350000,Rev I continuous + one assumed incremental peak; recurrence unknown
+EMERGENCY_14D_ONE_PEAK,471.116667,0.45,1046.925926,30.444444,565.340000,706.675000,1256.311111,Rev I continuous + one assumed incremental peak; recurrence unknown
